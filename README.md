@@ -2,14 +2,14 @@
 ### Future Interns | Data Science & Analytics Track | Task 2
 
 
-## 📌 Project Overview
+##  Project Overview
 Analysis of 7,032 telecom customers to understand why customers leave, which segments 
 are most at risk, and what the business can do to improve retention.
 
 **Tools:** Python, pandas, matplotlib, Google Colab
 
 
-## 🔍 Key Insights
+##  Key Insights
 
 - **Overall churn rate:** 26.6% (1,869 of 7,032 customers) — well above the healthy 
   benchmark for subscription businesses
@@ -27,7 +27,7 @@ are most at risk, and what the business can do to improve retention.
 *Note: these findings show associations in the data, not proven causes.*
 
 
-## 💡 Recommendations
+##  Recommendations
 
 1. Offer incentives to move month-to-month customers onto one- or two-year contracts
 2. Invest in onboarding and check-ins during the first 12 months
@@ -36,7 +36,7 @@ are most at risk, and what the business can do to improve retention.
 5. Encourage automatic payment methods over electronic checks
 
 
-## 📈 Visualizations
+## Visualizations
 
 ### Churn Rate by Contract Type
 ![Contract Chart](chart1_contract.png)
@@ -52,7 +52,7 @@ are most at risk, and what the business can do to improve retention.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 - `churn_analysis.ipynb` — Full analysis notebook with code and insights
 - `chart1_contract.png` — Churn by contract type
 - `chart2_tenure.png` — Churn by tenure
@@ -61,7 +61,7 @@ are most at risk, and what the business can do to improve retention.
 
 ---
 
-## 📊 Dataset
+##  Dataset
 Telco Customer Churn Dataset — [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
 ---
